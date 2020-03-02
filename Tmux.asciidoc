@@ -1,8 +1,9 @@
 :toc:
 :experimental:
 
+== Window Management
 
-.Window Management
+.Window Management keys
 |===
 |Name | Keyboard short cut | Remarks
 
@@ -37,7 +38,10 @@
 
 |===
 
-.Pane Management
+
+== Pane Management
+
+.Pane Management keys
 |===
 |Name | Keyboard short cut | Remarks
 
