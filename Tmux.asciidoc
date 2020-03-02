@@ -1,9 +1,8 @@
 :toc:
 :experimental:
 
-== Window Management
 
-.Windows key
+.Window Management
 |===
 |Name | Keyboard short cut | Remarks
 
@@ -16,7 +15,7 @@
 |
 
 |Move Window
-|kbd:[Ctrl + b] kbd:[n]/kbd:[p]
+|kbd:[Ctrl + b] `<n\|p>`
 |kbd:[n] for next, kbd:[p]  for previous
 
 |Move to specific Window
@@ -35,5 +34,36 @@
 |kbd:[Ctrl + b] kbd:[&]
 |
 
+
+|===
+
+.Pane Management
+|===
+|Name | Keyboard short cut | Remarks
+
+|Split Vertically
+|kbd:[Ctrl + b] kbd:[%]
+|
+
+|Split Horizontally
+|kbd:[Ctrl + b] kbd:["]
+|
+
+|Cycle through the pnaes
+|kbd:[Ctrl + b] kbd:[o]
+|
+
+|Move through the pnaes
+|kbd:[Ctrl + b] `<arrow-key>`
+|where `<arrow-key>` is either kbd:[Up], kbd:[Down], kbd:[Left] or kbd:[Right]
+
+|Cycle through default
+|kbd:[Ctrl + b] kbd:[Spacebar]
+|cycles between `even-horizontal`, `even-vertical`, `main-horizontal`, `main-vertical`, `tiled`
+
+
+|Kill a pane
+|kbd:[Ctrl + b] kbd:[x]
+|
 
 |===
