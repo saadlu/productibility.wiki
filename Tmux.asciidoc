@@ -1,0 +1,23 @@
+:toc:
+:experimental:
+
+== Window Management
+
+.Create Window
+kbd:[Ctrl + b] kbd:[c]
+
+.Rename window
+kbd:[Ctrl + b] kbd:[,]
+
+.Move Window
+kbd:[Ctrl + b] kbd:[n]/kbd:[p]
+
+kbd:[Ctrl + b] kbd:[0] (to move to window 0)
+
+.Open Visual menu of Windows
+kbd:[Ctrl+b] kbd:[w]
+
+.Find Window
+kbd:[Ctrl+b] kbd:[f]
+
+Type the name of the window and press kbd:[Enter]
