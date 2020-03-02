@@ -3,7 +3,7 @@
 
 == Window Management
 
-.Table Title
+.Windows key
 |===
 |Name | Keyboard short cut | Remarks
 
@@ -30,6 +30,10 @@
 |Find a Window by name
 |kbd:[Ctrl + b] kbd:[f]
 |Type the name of the window and press kbd:[Enter]
+
+|Close a Window
+|kbd:[Ctrl + b] kbd:[&]
+|
 
 
 |===
