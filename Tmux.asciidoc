@@ -71,3 +71,28 @@
 |
 
 |===
+
+== Command Mode
+
+kbd:[Ctrl+b] kbd:[:] enters command mode, which can be used to issue Tmux commands. The short-cuts above are shorts-cuts to commands. For example, issuing the follow command on the command mode:
+
+[source]
+----
+new-window
+----
+
+creates a new window, just like kbd:[Ctrl+b] kbd:[c] does. But it can take additional arguments:
+
+[source]
+----
+new-window -n console
+----
+
+creates a new window and names it `console`
+
+[source]
+----
+new-window -n Processes "top"
+----
+
+creates a new window named `Processes` and runs the `top` command.
