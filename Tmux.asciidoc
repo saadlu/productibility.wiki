@@ -57,7 +57,7 @@
 |kbd:[Ctrl + b] kbd:[o]
 |
 
-|Move through the pnaes
+|Move through the panes
 |kbd:[Ctrl + b] `<arrow-key>`
 |where `<arrow-key>` is either kbd:[Up], kbd:[Down], kbd:[Left] or kbd:[Right]
 
